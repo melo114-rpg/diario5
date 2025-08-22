@@ -1,0 +1,94 @@
+/* --- Estilos do chat --- */
+
+body {
+    background-color: #fff; /* Cor de fundo branca */
+    font-family: 'Digi Grotesk', sans-serif; /* Nova fonte */
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    height: 80vh;
+    border: 2px solid #000;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.5);
+    padding: 20px;
+    background-color: #fff;
+    position: relative;
+    border-radius: 5px;
+}
+
+.chat-box {
+    height: calc(100% - 60px);
+    overflow-y: auto;
+    padding-bottom: 20px;
+    border-bottom: 2px dashed #ccc;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+.message.bot-message {
+    background-color: #f0f0e0;
+    text-align: left;
+    border-left: 3px solid #888;
+}
+
+.message.user-message {
+    background-color: #e0e0f0;
+    text-align: right;
+    border-right: 3px solid #888;
+}
+
+.initials {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.input-container {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+
+#user-input {
+    width: 100%;
+    border: 2px solid #000;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 1em;
+    font-family: 'Digi Grotesk', sans-serif;
+    background-color: #fff;
+    outline: none; /* Remove a borda de foco padrão */
+}
+
+/* --- Efeito de Glitch --- */
+.glitch-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.glitch-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
